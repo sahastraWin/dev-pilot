@@ -67,7 +67,7 @@ export default function HomePage() {
       </header>
 
       <main className="relative z-10 mx-auto w-full max-w-6xl px-5 pb-24">
-        <section className="grid items-center gap-12 py-14 md:py-24 lg:grid-cols-[1.05fr_1fr]">
+        <section className="grid min-h-[calc(100svh-8rem)] items-center gap-12 py-14 lg:grid-cols-[1.05fr_1fr]">
           <div className="dp-rise space-y-7">
             <span className="inline-flex items-center gap-2 rounded-full border bg-card/70 px-3 py-1 font-mono text-xs text-muted-foreground backdrop-blur">
               <Compass className="size-3.5 text-primary" />
